@@ -1,0 +1,10 @@
+elasticsearch>=8,<9
+requests
+beautifulsoup4
+pandas
+numpy
+Sastrawi
+scikit-learn
+ipywidgets
+matplotlib
+notebook
