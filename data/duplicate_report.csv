@@ -1,0 +1,3 @@
+doc_a,doc_b,url_a,url_b,cosine,hash_identik,keputusan
+3c7579682e67,47ebdeeec80e,https://sport.detik.com/sportstyle/d-8771669/pcw-2026-ajak-warga-gading-serpong-nikmati-fun-walk-penuh-warna,https://sport.detik.com/sportstyle/d-8771657/paramount-color-walk-2026-ajak-masyarakat-nikmati-fun-walk-penuh-warna,0.9921,True,"hapus doc_b, pertahankan doc_a"
+d2969fc48395,73c56b6f5839,https://sport.detik.com/moto-gp/d-8731849/motogp-sepang-2026-aspira-terus-beri-dukungan-untuk-gresini-racing,https://sport.detik.com/moto-gp/d-8731848/aspira-dukung-gresini-racing-hadapi-motogp-malaysia-2026,0.9846,False,"hapus doc_b, pertahankan doc_a"
